@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense & Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💰 Expense Tracker</h1>
+
+<div class="container">
+
+  <h2>Add Expense</h2>
+  <form id="expenseForm">
+    <input type="date" id="date" required>
+
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Medical</option>
+      <option>Shopping</option>
+      <option>Other</option>
+    </select>
+
+    <input type="number" id="amount" placeholder="Amount" required>
+    <input type="text" id="note" placeholder="Note">
+
+    <button type="submit">Add</button>
+  </form>
+
+  <h2>Monthly Budget</h2>
+  <input type="number" id="budget" placeholder="Set Budget">
+  <button onclick="setBudget()">Save Budget</button>
+
+  <h2>Search</h2>
+  <input type="month" id="filterMonth">
+  <select id="filterCategory">
+    <option value="">All Categories</option>
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Medical</option>
+    <option>Shopping</option>
+    <option>Other</option>
+  </select>
+  <button onclick="filterExpenses()">Search</button>
+
+  <h2>Summary</h2>
+  <p id="totalExpense">Total: ₹0</p>
+  <p id="warning"></p>
+
+  <h3>Category-wise</h3>
+  <ul id="categoryList"></ul>
+
+  <h2>All Expenses</h2>
+  <ul id="expenseList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
